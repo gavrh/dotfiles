@@ -70,6 +70,7 @@ c.auto_save.session = False
 c.content.autoplay = False
 c.editor.command = ["nvim", "{}"]
 c.scrolling.smooth = True
+c.zoom.default = 90
 
 # bindings
 config.bind('<Ctrl-s>', 'config-cycle tabs.show always never')
